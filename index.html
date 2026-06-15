@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quản lý sân cầu lông</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>🏸 Badminton</h2>
+    <a href="index.html">🏠 Dashboard</a>
+    <a href="booking.html">📅 Đặt sân</a>
+    <a href="order.html">🥤 Order</a>
+    <a href="payment.html">💳 Thanh toán</a>
+    <a href="invoice.html">📄 Hóa đơn</a>
+</div>
+
+<div class="content">
+
+    <h2>💰 Doanh thu: <span id="revenue">0</span> đ</h2>
+    <h1>Dashboard</h1>
+
+    <div class="add-form">
+        <input type="text" id="courtName" placeholder="Tên sân">
+        <input type="number" id="courtPrice" placeholder="Giá thuê">
+        <button onclick="addCourt()">➕ Thêm sân</button>
+    </div>
+
+    <div id="courtList"></div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
